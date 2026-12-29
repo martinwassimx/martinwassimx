@@ -1,13 +1,12 @@
-
-name: Generate Contribution Snake
+name: Generate Snake Animation
 
 on:
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
-    branches:
-      - main
+    paths:
+      - ".github/workflows/snake.yml"
 
 permissions:
   contents: write
@@ -15,17 +14,21 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
       - name: Generate Snake
         uses: Platane/snk@v3
         with:
           github_user_name: martinwassimx
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#EAF4FF&color_dots=#102238,#173D64,#1E5F99,#2878D0,#69B5FF
+            dist/github-contribution-grid-snake-light.svg?color_snake=#10233F&color_dots=#E5F0FF,#C6DFFF,#8FC2FF,#3B91F5,#1557A6
 
-      - name: Publish Snake
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+      - name: Push Snake
+        uses: crazy-max/ghaction-github-pages@v3
         with:
           target_branch: output
           build_dir: dist

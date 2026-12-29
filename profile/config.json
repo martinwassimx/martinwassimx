@@ -1,90 +1,173 @@
 {
   "username": "martinwassimx",
-  "displayName": "MARTIN WASSIM",
-  "headline": "SOFTWARE ENGINEER  /  FULL-STACK DEVELOPER  /  AI BUILDER",
-  "location": "Egypt",
-  "website": "https://www.martinx.work/",
-  "accent": "#1FCBF7",
-  "background": "#17191B",
-  "surface": "#202428",
-  "muted": "#9AA6AE",
-  "about": [
-    "I build software products across web, backend, AI, and desktop.",
-    "Interested in system architecture, automation, performance, and thoughtful UI.",
-    "Currently exploring intelligent assistants and developer-focused tools."
-  ],
-  "stack": {
-    "Languages": [
-      "TypeScript",
-      "JavaScript",
-      "Python",
-      "Rust",
-      "C#",
-      "SQL"
-    ],
-    "Frontend": [
-      "React",
-      "Next.js",
-      "Vite",
-      "Tailwind CSS"
-    ],
-    "Backend & Data": [
-      "Node.js",
-      "FastAPI",
-      "PostgreSQL",
-      "Redis",
-      "Prisma",
-      "Supabase"
-    ],
-    "Tools": [
-      "Git",
-      "GitHub",
-      "VS Code",
-      "Docker",
-      "Linux"
-    ]
+  "name": "MARTIN",
+  "displayName": "Martin Wassim",
+  "role": "AI & Full-Stack Systems Engineer",
+  "location": "Giza, Egypt",
+  "tagline": "Robotics & Software Engineering @ Helwan National University",
+  "avatar": "profile/avatar.svg",
+  "avatarCrop": {
+    "left": 0,
+    "top": 0,
+    "width": 440,
+    "height": 440
   },
+  "about": [
+    {
+      "msg": "building full-stack systems and intelligent software",
+      "date": "now"
+    },
+    {
+      "msg": "engineering computer vision, RAG and robotics solutions",
+      "date": "ongoing"
+    },
+    {
+      "msg": "developing Rust desktop and Windows applications",
+      "date": "ongoing"
+    },
+    {
+      "msg": "studying Robotics & Software Engineering at Helwan",
+      "date": "2023 – 2027"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Rust",
+      "icon": "siRust"
+    },
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "siTypescript"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "siJavascript"
+    },
+    {
+      "name": "C#",
+      "icon": "csharp"
+    },
+    {
+      "name": "React",
+      "icon": "siReact"
+    },
+    {
+      "name": "Next.js",
+      "icon": "siNextdotjs"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "siFastapi"
+    },
+    {
+      "name": "PyTorch",
+      "icon": "siPytorch"
+    },
+    {
+      "name": "TensorFlow",
+      "icon": "siTensorflow"
+    },
+    {
+      "name": "OpenCV",
+      "icon": "siOpencv"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "siPostgresql"
+    },
+    {
+      "name": "Supabase",
+      "icon": "siSupabase"
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": "siTailwindcss"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit"
+    },
+    {
+      "name": "Docker",
+      "icon": "siDocker"
+    }
+  ],
   "projects": [
     {
-      "name": "JARVIS",
-      "tag": "AI WORK ASSISTANT",
-      "description": "A multi-user AI workspace with orchestration, tools, approvals, and integrations.",
-      "url": "",
-      "tech": "Next.js · Prisma · PostgreSQL · Redis · Grok"
+      "name": "VELORA",
+      "url": "https://github.com/martinwassimx/Velora-Game",
+      "desc": "A daily mission platform designed to turn consistent action into measurable progress.",
+      "lang": "TypeScript",
+      "tags": [
+        "Next.js",
+        "React",
+        "Tailwind"
+      ]
     },
     {
-      "name": "Systemize EG",
-      "tag": "DIGITAL PRODUCT PLATFORM",
-      "description": "A full-platform product with a modern web experience and separated environments.",
-      "url": "https://www.systemize-eg.tech/",
-      "tech": "React · TypeScript · Supabase"
+      "name": "MASWITCH",
+      "url": "https://github.com/martinwassimx/MaSwitch",
+      "desc": "Lightweight Windows gaming launcher and Riot Games account manager with encrypted credential storage.",
+      "lang": "TypeScript",
+      "tags": [
+        "Desktop",
+        "Security",
+        "Windows"
+      ]
     },
     {
-      "name": "Rustychromix",
-      "tag": "WINDOWS DESKTOP BROWSER",
-      "description": "A lightweight Windows browser built with Rust and Microsoft Edge WebView2.",
-      "url": "",
-      "tech": "Rust · WebView2"
+      "name": "ENTERPRISE IT DASHBOARD",
+      "url": "https://github.com/martinwassimx/Enterprise-IT-Request-Dashboard",
+      "desc": "Enterprise ticketing and workflow system with API services, desktop tooling and SQL Server.",
+      "lang": "C#",
+      "tags": [
+        "ASP.NET",
+        "VB.NET",
+        "SQL Server"
+      ]
     },
     {
-      "name": "HNU-LS",
-      "tag": "ENTERPRISE LEARNING SYSTEM",
-      "description": "A bilingual university and learning management platform with controlled workflows.",
-      "url": "",
-      "tech": "Python · FastAPI · React · PostgreSQL"
+      "name": "RAG DOCUMENT ASSISTANT",
+      "url": "https://github.com/martinwassimx/RAG-Powered-Document-Assistant",
+      "desc": "Privacy-focused assistant for academic PDFs with semantic retrieval and grounded citations.",
+      "lang": "Python",
+      "tags": [
+        "RAG",
+        "ChromaDB",
+        "FastAPI"
+      ]
     }
   ],
-  "socials": [
+  "links": [
     {
-      "label": "GITHUB",
-      "value": "martinwassimx",
-      "url": "https://github.com/martinwassimx"
+      "label": "Portfolio",
+      "sub": "martinx.work",
+      "url": "https://www.martinx.work/",
+      "icon": "siGooglechrome"
     },
     {
-      "label": "PORTFOLIO",
-      "value": "martinx.work",
-      "url": "https://www.martinx.work/"
+      "label": "GitHub",
+      "sub": "martinwassimx",
+      "url": "https://github.com/martinwassimx",
+      "icon": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "sub": "martin-wassim",
+      "url": "https://www.linkedin.com/in/martin-wassim/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "sub": "say hello",
+      "url": "mailto:martinwassims@gmail.com",
+      "icon": "mail"
     }
   ],
-  "footer": "git push origin main  ·  building what comes next"
+  "timezone": "Africa/Cairo",
+  "portfolio": "https://www.martinx.work/"
 }
