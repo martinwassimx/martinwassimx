@@ -1,0 +1,90 @@
+{
+  "username": "martinwassimx",
+  "displayName": "MARTIN WASSIM",
+  "headline": "SOFTWARE ENGINEER  /  FULL-STACK DEVELOPER  /  AI BUILDER",
+  "location": "Egypt",
+  "website": "https://www.martinx.work/",
+  "accent": "#1FCBF7",
+  "background": "#17191B",
+  "surface": "#202428",
+  "muted": "#9AA6AE",
+  "about": [
+    "I build software products across web, backend, AI, and desktop.",
+    "Interested in system architecture, automation, performance, and thoughtful UI.",
+    "Currently exploring intelligent assistants and developer-focused tools."
+  ],
+  "stack": {
+    "Languages": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "Rust",
+      "C#",
+      "SQL"
+    ],
+    "Frontend": [
+      "React",
+      "Next.js",
+      "Vite",
+      "Tailwind CSS"
+    ],
+    "Backend & Data": [
+      "Node.js",
+      "FastAPI",
+      "PostgreSQL",
+      "Redis",
+      "Prisma",
+      "Supabase"
+    ],
+    "Tools": [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Docker",
+      "Linux"
+    ]
+  },
+  "projects": [
+    {
+      "name": "JARVIS",
+      "tag": "AI WORK ASSISTANT",
+      "description": "A multi-user AI workspace with orchestration, tools, approvals, and integrations.",
+      "url": "",
+      "tech": "Next.js · Prisma · PostgreSQL · Redis · Grok"
+    },
+    {
+      "name": "Systemize EG",
+      "tag": "DIGITAL PRODUCT PLATFORM",
+      "description": "A full-platform product with a modern web experience and separated environments.",
+      "url": "https://www.systemize-eg.tech/",
+      "tech": "React · TypeScript · Supabase"
+    },
+    {
+      "name": "Rustychromix",
+      "tag": "WINDOWS DESKTOP BROWSER",
+      "description": "A lightweight Windows browser built with Rust and Microsoft Edge WebView2.",
+      "url": "",
+      "tech": "Rust · WebView2"
+    },
+    {
+      "name": "HNU-LS",
+      "tag": "ENTERPRISE LEARNING SYSTEM",
+      "description": "A bilingual university and learning management platform with controlled workflows.",
+      "url": "",
+      "tech": "Python · FastAPI · React · PostgreSQL"
+    }
+  ],
+  "socials": [
+    {
+      "label": "GITHUB",
+      "value": "martinwassimx",
+      "url": "https://github.com/martinwassimx"
+    },
+    {
+      "label": "PORTFOLIO",
+      "value": "martinx.work",
+      "url": "https://www.martinx.work/"
+    }
+  ],
+  "footer": "git push origin main  ·  building what comes next"
+}
