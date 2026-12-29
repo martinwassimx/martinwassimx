@@ -5,141 +5,87 @@
   "role": "AI & Full-Stack Systems Engineer",
   "location": "Giza, Egypt",
   "tagline": "Robotics & Software Engineering @ Helwan National University",
-  "avatar": "profile/avatar.svg",
+  "avatar": "profile/avatar.png",
   "avatarCrop": {
-    "left": 0,
+    "left": 50,
     "top": 0,
-    "width": 440,
-    "height": 440
+    "width": 500,
+    "height": 500
   },
   "about": [
     {
-      "msg": "building full-stack systems and intelligent software",
-      "date": "now"
+      "msg": "Founder & Lead Engineer @ Systemize EG",
+      "date": "Dec 2025 - now"
     },
     {
-      "msg": "engineering computer vision, RAG and robotics solutions",
-      "date": "ongoing"
+      "msg": "IT Intern @ Alexandria Construction (TMG)",
+      "date": "Sep - Oct 2026"
     },
     {
-      "msg": "developing Rust desktop and Windows applications",
-      "date": "ongoing"
+      "msg": "Software Dev Intern @ NSF (Orascom)",
+      "date": "Aug - Sep 2026"
     },
     {
-      "msg": "studying Robotics & Software Engineering at Helwan",
-      "date": "2023 – 2027"
+      "msg": "B.Sc. Robotics & Software Eng @ HNU",
+      "date": "2023 - 2027"
     }
   ],
   "stack": [
-    {
-      "name": "Rust",
-      "icon": "siRust"
-    },
-    {
-      "name": "Python",
-      "icon": "siPython"
-    },
-    {
-      "name": "TypeScript",
-      "icon": "siTypescript"
-    },
-    {
-      "name": "JavaScript",
-      "icon": "siJavascript"
-    },
-    {
-      "name": "C#",
-      "icon": "csharp"
-    },
-    {
-      "name": "React",
-      "icon": "siReact"
-    },
-    {
-      "name": "Next.js",
-      "icon": "siNextdotjs"
-    },
-    {
-      "name": "FastAPI",
-      "icon": "siFastapi"
-    },
-    {
-      "name": "PyTorch",
-      "icon": "siPytorch"
-    },
-    {
-      "name": "TensorFlow",
-      "icon": "siTensorflow"
-    },
-    {
-      "name": "OpenCV",
-      "icon": "siOpencv"
-    },
-    {
-      "name": "PostgreSQL",
-      "icon": "siPostgresql"
-    },
-    {
-      "name": "Supabase",
-      "icon": "siSupabase"
-    },
-    {
-      "name": "Tailwind CSS",
-      "icon": "siTailwindcss"
-    },
-    {
-      "name": "Git",
-      "icon": "siGit"
-    },
-    {
-      "name": "Docker",
-      "icon": "siDocker"
-    }
+    { "name": "Rust", "icon": "siRust" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": ".NET", "icon": "siDotnet" },
+    { "name": "SQL Server", "icon": "sqlserver" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "Tailwind", "icon": "siTailwindcss" },
+    { "name": "Three.js", "icon": "siThreedotjs" },
+    { "name": "Framer", "icon": "siFramer" },
+    { "name": "Electron", "icon": "siElectron" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "Vite", "icon": "siVite" },
+    { "name": "FastAPI", "icon": "siFastapi" },
+    { "name": "Flask", "icon": "siFlask" },
+    { "name": "Supabase", "icon": "siSupabase" },
+    { "name": "PyTorch", "icon": "siPytorch" },
+    { "name": "TensorFlow", "icon": "siTensorflow" },
+    { "name": "OpenCV", "icon": "siOpencv" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "Docker", "icon": "siDocker" }
   ],
   "projects": [
     {
+      "name": "Ma Controller",
+      "url": "https://github.com/martinwassimx/Soundcore-Headphones-Controller",
+      "demo": "https://github.com/martinwassimx/Soundcore-Headphones-Controller/releases/tag/v2.13.0",
+      "desc": "Windows desktop audio control center in Rust supporting 41 Soundcore models over Bluetooth RFCOMM.",
+      "lang": "Rust",
+      "tags": ["Rust", "Iced GUI", "Bluetooth"]
+    },
+    {
+      "name": "MaSwitch",
+      "url": "https://github.com/martinwassimx/MaSwitch",
+      "demo": "https://maswitch.martinx.work/",
+      "desc": "Open-source Windows gaming launcher and account switcher with encrypted credential storage.",
+      "lang": "TypeScript",
+      "tags": ["Electron", "React", "SQLite"]
+    },
+    {
       "name": "VELORA",
       "url": "https://github.com/martinwassimx/Velora-Game",
-      "desc": "A daily mission platform designed to turn consistent action into measurable progress.",
+      "desc": "Gamified daily mission platform turning consistent action into RPG-style progress and streaks.",
       "lang": "TypeScript",
-      "tags": [
-        "Next.js",
-        "React",
-        "Tailwind"
-      ]
+      "tags": ["Next.js", "Supabase", "Tailwind"]
     },
     {
-      "name": "MASWITCH",
-      "url": "https://github.com/martinwassimx/MaSwitch",
-      "desc": "Lightweight Windows gaming launcher and Riot Games account manager with encrypted credential storage.",
-      "lang": "TypeScript",
-      "tags": [
-        "Desktop",
-        "Security",
-        "Windows"
-      ]
-    },
-    {
-      "name": "ENTERPRISE IT DASHBOARD",
-      "url": "https://github.com/martinwassimx/Enterprise-IT-Request-Dashboard",
-      "desc": "Enterprise ticketing and workflow system with API services, desktop tooling and SQL Server.",
-      "lang": "C#",
-      "tags": [
-        "ASP.NET",
-        "VB.NET",
-        "SQL Server"
-      ]
-    },
-    {
-      "name": "RAG DOCUMENT ASSISTANT",
+      "name": "RAG Assistant",
       "url": "https://github.com/martinwassimx/RAG-Powered-Document-Assistant",
-      "desc": "Privacy-focused assistant for academic PDFs with semantic retrieval and grounded citations.",
+      "desc": "Privacy-focused RAG assistant for PDFs with semantic chunking, ChromaDB and grounded citations.",
       "lang": "Python",
-      "tags": [
-        "RAG",
-        "ChromaDB",
-        "FastAPI"
-      ]
+      "tags": ["Python", "RAG", "FastAPI"]
     }
   ],
   "links": [
@@ -147,7 +93,7 @@
       "label": "Portfolio",
       "sub": "martinx.work",
       "url": "https://www.martinx.work/",
-      "icon": "siGooglechrome"
+      "icon": "globe"
     },
     {
       "label": "GitHub",
@@ -160,6 +106,18 @@
       "sub": "martin-wassim",
       "url": "https://www.linkedin.com/in/martin-wassim/",
       "icon": "linkedin"
+    },
+    {
+      "label": "Systemize EG",
+      "sub": "systemize-eg.tech",
+      "url": "https://www.systemize-eg.tech/",
+      "icon": "layers"
+    },
+    {
+      "label": "Resume / CV",
+      "sub": "PDF · 2026",
+      "url": "https://www.martinx.work/Martin-Wassim-CV.pdf",
+      "icon": "file"
     },
     {
       "label": "Email",

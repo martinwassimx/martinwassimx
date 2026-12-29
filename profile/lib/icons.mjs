@@ -38,7 +38,10 @@ const CUSTOM = {
   vscode: L('<path d="M17 2.8L8.5 10.6 4.6 7.6 2.8 8.7v6.6l1.8 1.1 3.9-3L17 21.2l4.2-2V4.8z"/><path d="M17 2.8v18.4M8.5 10.6v2.8"/>'),
   visualstudio: L('<path d="M17.2 2.5L9 10.2 4.7 6.9 2.8 7.9v8.2l1.9 1 4.3-3.3 8.2 7.7 4.1-2V4.5z"/><path d="M17.2 2.5v19M9 10.2v3.6"/>'),
   mail: L('<rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3.5 7l8.5 6.5L20.5 7"/>'),
-  linkedin: L('<rect x="2.5" y="2.5" width="19" height="19" rx="4"/><path d="M7.5 10.5V17M7.5 7.2v.1M11.5 17v-6.5M11.5 13.5c0-1.7 1-3 2.8-3s2.7 1.2 2.7 3V17"/>')
+  linkedin: L('<rect x="2.5" y="2.5" width="19" height="19" rx="4"/><path d="M7.5 10.5V17M7.5 7.2v.1M11.5 17v-6.5M11.5 13.5c0-1.7 1-3 2.8-3s2.7 1.2 2.7 3V17"/>'),
+  globe: L('<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5a14.5 14.5 0 0 1 0 19M12 2.5a14.5 14.5 0 0 0 0 19"/>'),
+  file: L('<path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h5"/>'),
+  layers: L('<path d="M12 3L2.5 8l9.5 5 9.5-5z"/><path d="M2.5 12.5L12 17.5l9.5-5M2.5 17L12 22l9.5-5"/>')
 };
 
 /** icon drawn in a size x size box at (x,y), coloured with `color` */
